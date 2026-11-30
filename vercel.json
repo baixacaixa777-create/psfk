@@ -3,7 +3,6 @@
   "outputDirectory": "backend",
   "devCommand": "cd backend && npm run dev",
   "installCommand": "cd backend && npm install",
-  "framework": "none",
   "rewrites": [
     {
       "source": "/:token([a-f0-9]{48})",
