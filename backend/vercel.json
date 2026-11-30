@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/:token([a-f0-9]{48})",
+      "destination": "/api/pagina?token=:token"
+    }
+  ],
+  "functions": {
+    "api/**": {
+      "includeFiles": "views/**"
+    }
+  },
+  "crons": [
+    { "path": "/api/health", "schedule": "0 13 * * *" }
+  ]
+}
