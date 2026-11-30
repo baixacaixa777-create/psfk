@@ -5,11 +5,6 @@
       "destination": "/api/pagina?token=:token"
     }
   ],
-  "functions": {
-    "api/**": {
-      "includeFiles": "views/**"
-    }
-  },
   "crons": [
     { "path": "/api/health", "schedule": "0 13 * * *" }
   ]
